@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Portfolio | Home</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <a class="brand" href="index.html">
+          <span class="logo" aria-hidden="true"></span>
+          <span>MyPortfolio</span>
+        </a>
+
+        <nav id="navLinks" class="nav-links" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="nav-right">
+          <a class="btn" href="projects.html">ดูผลงาน</a>
+          <button
+            id="hamburger"
+            class="hamburger"
+            aria-label="Open menu"
+          ></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div class="card intro">
+          <div class="kicker">Frontend • HTML/CSS/JS</div>
+          <h1>
+            สวัสดี! ฉันคือ <span style="color: var(--brand)">ชื่อของคุณ</span>
+          </h1>
+          <p>
+            นี่คือเว็บพอร์ตฟอลิโอแบบเรียบเท่ ใช้งานจริง มี Navbar
+            ลิงก์ไปแต่ละหน้าได้ และรองรับมือถือด้วย
+          </p>
+          <div class="badges">
+            <span class="badge">Responsive</span>
+            <span class="badge">Clean UI</span>
+            <span class="badge">Multi-page</span>
+          </div>
+
+          <div
+            style="margin-top: 16px; display: flex; gap: 10px; flex-wrap: wrap"
+          >
+            <a class="btn btn-primary" href="contact.html">ติดต่อฉัน</a>
+            <a class="btn" href="about.html">รู้จักฉัน</a>
+          </div>
+        </div>
+
+        <div class="card side">
+          <h2 style="margin: 0 0 10px">Quick Stats</h2>
+          <div class="stat-grid">
+            <div class="stat">
+              <div class="num">10+</div>
+              <div class="lbl">Mini Projects</div>
+            </div>
+            <div class="stat">
+              <div class="num">1</div>
+              <div class="lbl">Portfolio Website</div>
+            </div>
+            <div class="stat">
+              <div class="num">3</div>
+              <div class="lbl">Skills: HTML/CSS/JS</div>
+            </div>
+            <div class="stat">
+              <div class="num">100%</div>
+              <div class="lbl">Mobile Friendly</div>
+            </div>
+          </div>
+
+          <div class="section">
+            <h2>Highlight</h2>
+            <div
+              class="card item"
+              style="background: rgba(255, 255, 255, 0.04)"
+            >
+              <h3>Project: QR Order UI</h3>
+              <p>หน้าตา UI สวย คลีน มี flow ลูกค้า/พนักงาน (ปรับข้อความได้)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>สิ่งที่คุณจะใส่ในเว็บนี้</h2>
+        <div class="grid">
+          <div class="card item">
+            <h3>ประวัติย่อ</h3>
+            <p>แนะนำตัวสั้น ๆ และเป้าหมาย</p>
+          </div>
+          <div class="card item">
+            <h3>ผลงาน</h3>
+            <p>ลิสต์โปรเจค + ลิงก์ GitHub/เดโม</p>
+          </div>
+          <div class="card item">
+            <h3>ช่องทางติดต่อ</h3>
+            <p>Email, LINE, LinkedIn ฯลฯ</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        © <span id="year"></span> ชื่อของคุณ • Built with HTML/CSS/JS
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

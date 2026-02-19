@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Portfolio | Contact</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <a class="brand" href="index.html"
+          ><span class="logo"></span><span>MyPortfolio</span></a
+        >
+        <nav id="navLinks" class="nav-links" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-right">
+          <a class="btn" href="projects.html">ดูผลงาน</a>
+          <button id="hamburger" class="hamburger" aria-label="Open menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card form">
+        <h1 style="margin: 0">Contact</h1>
+        <p style="margin-top: 0">
+          ฟอร์มนี้เป็น UI อย่างเดียว (ถ้าต้องการส่งจริงต้องทำ backend
+          หรือใช้บริการฟอร์ม)
+        </p>
+
+        <label>
+          ชื่อ
+          <input id="name" type="text" placeholder="Your name" />
+        </label>
+
+        <label>
+          อีเมล
+          <input id="email" type="email" placeholder="you@email.com" />
+        </label>
+
+        <label>
+          ข้อความ
+          <textarea id="message" placeholder="พิมพ์ข้อความ..."></textarea>
+        </label>
+
+        <button class="btn btn-primary" id="sendBtn">ส่งข้อความ</button>
+        <div
+          id="toast"
+          style="display: none; color: var(--brand); font-weight: 800"
+        ></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        หรือทักได้ที่: LINE / Facebook / LinkedIn (ใส่ลิงก์เอง)
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+      const sendBtn = document.getElementById("sendBtn");
+      const toast = document.getElementById("toast");
+
+      sendBtn.addEventListener("click", () => {
+        // demo validation แบบง่าย
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const msg = document.getElementById("message").value.trim();
+
+        if (!name || !email || !msg) {
+          toast.style.display = "block";
+          toast.textContent = "กรอกให้ครบก่อนนะ 🙂";
+          return;
+        }
+
+        toast.style.display = "block";
+        toast.textContent = "ส่งสำเร็จ (เดโม) ✅";
+      });
+    </script>
+  </body>
+</html>
